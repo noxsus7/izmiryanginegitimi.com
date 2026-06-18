@@ -7,6 +7,7 @@ import WhatsAppFloat from '@/components/ui/WhatsAppFloat';
 import MobileStickyBar from '@/components/ui/MobileStickyBar';
 import JsonLd from '@/components/seo/JsonLd';
 import { generateOrganizationSchema } from '@/lib/schemas';
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({
   subsets: ['latin', 'latin-ext'],
@@ -69,6 +70,7 @@ export default function RootLayout({
         <Footer />
         <WhatsAppFloat />
         <MobileStickyBar />
+        <Analytics />
       </body>
     </html>
   );
